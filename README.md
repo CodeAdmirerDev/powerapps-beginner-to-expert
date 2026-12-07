@@ -13,11 +13,13 @@ A structured, hands-on learning path and reference guide to go from **zero Power
   * Tenants, Environments (Default, Sandbox, Production, Trial), Managed Environments
   * Canvas Apps vs. Model-Driven Apps vs. Power Pages (when to use which)
   * Standard vs. Premium connectors, Licensing basics (Per App, Per User, Pay-as-you-go)
-* **Module 02 — Microsoft Dataverse Deep Dive** *(Coming Next)*
-  * Tables (Standard, Custom, Virtual, Elastic), Columns & Data Types, Choices (Global vs. Local)
-  * Relationships (`1:N`, `N:1`, `N:N`), Lookup behavior, Cascading rules
-  * Business Rules, Calculated & Rollup columns, Power Fx formula columns
-  * Dataverse vs. SharePoint Lists vs. Azure SQL (performance, delegation, security)
+  * **[Top 10 Interview Questions (MAANG & Top MNCs)](./phase-01-foundations/module-01-interview-questions.md)**
+* **[Module 02 — Microsoft Dataverse Deep Dive](./phase-01-foundations/module-02-dataverse-deep-dive/README.md)** ✅ *Available Now (Multi-Part Guide)*
+  * [01 — Tables, Ownership & Keys](./phase-01-foundations/module-02-dataverse-deep-dive/01-tables-and-keys.md) (Standard, Custom, Virtual, Elastic, Alternate Keys)
+  * [02 — Columns, Data Types & Smart Columns](./phase-01-foundations/module-02-dataverse-deep-dive/02-columns-and-data-types.md) (Date behaviors, Currency, Global Choices, Formula vs. Calculated vs. Rollup)
+  * [03 — Relationships & Cascading Behavior](./phase-01-foundations/module-02-dataverse-deep-dive/03-relationships-and-cascading.md) (`1:N`, Native vs. Manual `N:N`, Parental/Referential/Restrict)
+  * [04 — Business Rules, Dataverse vs. SharePoint vs. SQL & Hands-On Lab](./phase-01-foundations/module-02-dataverse-deep-dive/04-business-rules-and-comparison.md)
+  * [05 — Top 10 Interview Questions (MAANG & Top MNCs)](./phase-01-foundations/module-02-dataverse-deep-dive/05-interview-questions.md)
 
 ### Phase 2: Canvas Apps & Power Fx Mastery (Intermediate)
 * **Module 03 — Modern Canvas App UI & Responsive Design** *(Planned)*

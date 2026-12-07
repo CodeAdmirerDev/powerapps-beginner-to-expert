@@ -223,3 +223,10 @@ Test yourself before moving to **Module 02 (Microsoft Dataverse Deep Dive)**:
 5. **Premium licensing** (Per App, Power Apps Premium, or Pay-As-You-Go) for **every user** who opens the app—because Custom Connectors are Premium, and any Premium connector in an app upgrades the whole app's requirement.
 
 </details>
+
+---
+
+## 10. Next Step: Interview Prep & Module 02
+
+* **[Module 01 — Top 10 Interview Questions (MAANG & Top MNCs)](./module-01-interview-questions.md)**
+* **[Module 02 — Microsoft Dataverse Deep Dive](./module-02-dataverse-deep-dive/README.md)**
