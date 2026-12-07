@@ -1,0 +1,80 @@
+# Power Apps: Beginner to Expert (2026 Stack)
+
+A structured, hands-on learning path and reference guide to go from **zero Power Platform knowledge** to an **enterprise-ready, modern Power Apps & Dataverse Developer**.
+
+> **Who this is for:** Tailored for someone with **10 years of IT/software experience** who is new to Microsoft Power Platform and wants to master the **latest 2026 stack** (Modern Fluent UI v9 controls, Power Fx, Dataverse, Model-Driven Apps, Custom Pages, PCF React controls, Copilot/AI Builder, and GitHub Actions ALM)—without wasting time on basic programming or database theory.
+
+---
+
+## Proposed Curriculum: Beginner to Expert Power Apps Developer (2026 Stack)
+
+### Phase 1: Foundations & Ecosystem (Beginner)
+* **[Module 01 — Power Platform Architecture & Licensing](./phase-01-foundations/module-01-architecture-and-licensing.md)** ✅ *Available Now*
+  * Tenants, Environments (Default, Sandbox, Production, Trial), Managed Environments
+  * Canvas Apps vs. Model-Driven Apps vs. Power Pages (when to use which)
+  * Standard vs. Premium connectors, Licensing basics (Per App, Per User, Pay-as-you-go)
+* **Module 02 — Microsoft Dataverse Deep Dive** *(Coming Next)*
+  * Tables (Standard, Custom, Virtual, Elastic), Columns & Data Types, Choices (Global vs. Local)
+  * Relationships (`1:N`, `N:1`, `N:N`), Lookup behavior, Cascading rules
+  * Business Rules, Calculated & Rollup columns, Power Fx formula columns
+  * Dataverse vs. SharePoint Lists vs. Azure SQL (performance, delegation, security)
+
+### Phase 2: Canvas Apps & Power Fx Mastery (Intermediate)
+* **Module 03 — Modern Canvas App UI & Responsive Design** *(Planned)*
+  * Modern Controls (Fluent UI v9), Themes, Containers (Horizontal/Vertical auto-layout)
+  * Screen templates, Components, Component Libraries, `App.OnStart` vs. `App.Formulas` (Named Formulas)
+  * Responsive breakpoints (Desktop, Tablet, Mobile)
+* **Module 04 — Power Fx Language & State Management** *(Planned)*
+  * Variables (`Set`, `UpdateContext`), Collections (`Collect`, `ClearCollect`), `With()`, `ForAll()`
+  * **Delegation** (the #1 real-world bottleneck: delegable vs. non-delegable queries, workarounds)
+  * Error handling (`IfError`, `IsError`, `Notify`), User-Defined Functions (UDFs)
+* **Module 05 — Data Operations & Offline Capabilities** *(Planned)*
+  * `LookUp`, `Filter`, `Search`, `Patch` (create, update, bulk patch), `SubmitForm` vs. `Patch`
+  * Working with attachments, images, SharePoint, SQL, and Dataverse in Canvas Apps
+  * Mobile offline mode & Dataverse offline profiles
+
+### Phase 3: Model-Driven Apps & Custom Pages (Intermediate → Advanced)
+* **Module 06 — Model-Driven Apps (MDA)** *(Planned)*
+  * Forms (Main, Quick Create, Quick View), Views, Charts, Dashboards
+  * Business Process Flows (BPF), Site Maps, Modern App Designer
+  * Command Bar customization with **Power Fx**
+* **Module 07 — Converged Apps: Custom Pages** *(Planned)*
+  * Embedding Canvas-style Custom Pages inside Model-Driven Apps
+  * Passing context (`Param`, `RecordItem`), Side Panes, Dialogs
+
+### Phase 4: Automation, Integration & Pro-Dev Extensibility (Advanced)
+* **Module 08 — Power Automate Integration** *(Planned)*
+  * Instant cloud flows triggered from Power Apps (v2 trigger & `Respond to a PowerApp or flow`)
+  * Dataverse triggers & actions, OData filters, FetchXML queries, Child flows, Error handling (`Scope` try-catch)
+* **Module 09 — Custom Connectors & APIs** *(Planned)*
+  * Connecting REST APIs, OpenAPI/Swagger definitions, OAuth 2.0 / Microsoft Entra ID authentication
+  * Calling Azure Functions / ASP.NET Core Web APIs securely from Power Apps
+* **Module 10 — Pro-Dev Power Platform (10-Yr Dev Superpowers)** *(Planned)*
+  * **PCF (Power Apps Component Framework):** Building custom UI controls using **TypeScript + React** (`pac pcf init`)
+  * **Dataverse Plug-ins:** Server-side C# `.NET` plug-ins (Pre-validation, Pre-operation, Post-operation) & **Low-code Plug-ins**
+  * **Dataverse Web API & PAC CLI (`pac`):** Scripting, FetchXML, XrmToolBox essentials, Client-side JavaScript (`formContext`)
+
+### Phase 5: Modern AI, Security & Enterprise ALM (Expert)
+* **Module 11 — Copilot, AI Builder & Generative Capabilities** *(Planned)*
+  * Copilot in Power Apps (app generation, Copilot Studio agents embedded in apps)
+  * AI Builder (document processing, prompt engineering with GPT models, classification)
+  * Generative Pages & modern AI-assisted development patterns
+* **Module 12 — Security, Governance & Performance** *(Planned)*
+  * Dataverse Security Model: Business Units, Security Roles (User/BU/Parent-Child/Org), Field-level security, Teams
+  * DLP (Data Loss Prevention) policies, Monitor tool & Performance profiling
+* **Module 13 — Solutions, ALM & CI/CD** *(Planned)*
+  * Solutions (Managed vs. Unmanaged), Publishers, Environment Variables, Connection References
+  * **GitHub Actions** & **Azure DevOps** pipelines using Power Platform Build Tools / `pac cli`
+  * Automated testing (Power Apps Test Engine / Playwright)
+* **Module 14 — Capstone Projects & Interview Prep** *(Planned)*
+  * **Project 1 (Canvas + SharePoint/Dataverse):** Responsive Leave & Expense Tracker
+  * **Project 2 (Model-Driven + Custom Page + Power Automate):** Enterprise Ticketing / Asset Management System
+  * **Project 3 (Pro-Dev):** Custom PCF React Control + Azure API Custom Connector + GitHub Actions ALM Pipeline
+  * Architecture & Senior Power Platform Developer Interview Q&A
+
+---
+
+## How to Use This Repository
+1. Read each module in order, starting with **[Module 01](./phase-01-foundations/module-01-architecture-and-licensing.md)**.
+2. Complete the **Hands-On Lab** at the end of each module in your Power Apps Trial / Sandbox environment (`https://make.powerapps.com`).
+3. Test your understanding with the **Self-Check Quiz** at the end of each module before moving on.
