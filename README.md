@@ -48,9 +48,11 @@ A structured, hands-on learning path and reference guide to go from **zero Power
   * [03 — Business Process Flows (BPF) & Power Fx Command Bar](./phase-03-model-driven-and-custom-pages/module-06-model-driven-apps/03-bpf-and-powerfx-command-bar.md)
   * [04 — Hands-On Lab (25 Minutes)](./phase-03-model-driven-and-custom-pages/module-06-model-driven-apps/04-hands-on-lab.md)
   * [05 — Top 10 Interview Questions (MAANG & Top MNCs)](./phase-03-model-driven-and-custom-pages/module-06-model-driven-apps/05-interview-questions.md)
-* **Module 07 — Converged Apps: Custom Pages** *(Planned)*
-  * Embedding Canvas-style Custom Pages inside Model-Driven Apps
-  * Passing context (`Param`, `RecordItem`), Side Panes, Dialogs
+* **[Module 07 — Converged Apps: Custom Pages](./phase-03-model-driven-and-custom-pages/module-07-custom-pages/README.md)** ✅ *Available Now (Multi-Part Guide)*
+  * [01 — Custom Pages Architecture & Hosting Modes](./phase-03-model-driven-and-custom-pages/module-07-custom-pages/01-custom-pages-architecture.md)
+  * [02 — Passing Context, Dialogs & Side Panes](./phase-03-model-driven-and-custom-pages/module-07-custom-pages/02-context-dialogs-and-side-panes.md)
+  * [03 — Hands-On Lab (20 Minutes)](./phase-03-model-driven-and-custom-pages/module-07-custom-pages/03-hands-on-lab.md)
+  * [04 — Top 10 Interview Questions (MAANG & Top MNCs)](./phase-03-model-driven-and-custom-pages/module-07-custom-pages/04-interview-questions.md)
 
 ### Phase 4: Automation, Integration & Pro-Dev Extensibility (Advanced)
 * **Module 08 — Power Automate Integration** *(Planned)*
