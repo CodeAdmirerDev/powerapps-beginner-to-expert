@@ -80,9 +80,12 @@ A structured, hands-on learning path and reference guide to go from **zero Power
   * [03 — Copilot Studio Agents, Governance & Responsible AI](./phase-05-ai-security-and-alm/module-11-copilot-and-ai-builder/03-copilot-studio-integration.md)
   * [04 — Hands-On Lab (25 Minutes)](./phase-05-ai-security-and-alm/module-11-copilot-and-ai-builder/04-hands-on-lab.md)
   * [05 — Top 10 Interview Questions (MAANG & Top MNCs)](./phase-05-ai-security-and-alm/module-11-copilot-and-ai-builder/05-interview-questions.md)
-* **Module 12 — Security, Governance & Performance** *(Planned)*
-  * Dataverse Security Model: Business Units, Security Roles (User/BU/Parent-Child/Org), Field-level security, Teams
-  * DLP (Data Loss Prevention) policies, Monitor tool & Performance profiling
+* **[Module 12 — Security, Governance & Performance](./phase-05-ai-security-and-alm/module-12-security-governance-and-performance/README.md)** ✅ *Available Now (Multi-Part Guide)*
+  * [01 — Dataverse Security Model (BUs, Roles, `Append` vs. `Append To`, Teams & FLS)](./phase-05-ai-security-and-alm/module-12-security-governance-and-performance/01-dataverse-security-model.md)
+  * [02 — DLP Policies & Tenant Governance](./phase-05-ai-security-and-alm/module-12-security-governance-and-performance/02-dlp-and-tenant-governance.md)
+  * [03 — Performance Profiling: Power Apps Monitor & Application Insights](./phase-05-ai-security-and-alm/module-12-security-governance-and-performance/03-monitor-and-performance-tuning.md)
+  * [04 — Hands-On Lab (25 Minutes)](./phase-05-ai-security-and-alm/module-12-security-governance-and-performance/04-hands-on-lab.md)
+  * [05 — Top 10 Interview Questions (MAANG & Top MNCs)](./phase-05-ai-security-and-alm/module-12-security-governance-and-performance/05-interview-questions.md)
 * **Module 13 — Solutions, ALM & CI/CD** *(Planned)*
   * Solutions (Managed vs. Unmanaged), Publishers, Environment Variables, Connection References
   * **GitHub Actions** & **Azure DevOps** pipelines using Power Platform Build Tools / `pac cli`
