@@ -42,10 +42,12 @@ A structured, hands-on learning path and reference guide to go from **zero Power
   * [05 — Top 10 Interview Questions (MAANG & Top MNCs)](./phase-02-canvas-apps-and-powerfx/module-05-data-operations-and-offline/05-interview-questions.md)
 
 ### Phase 3: Model-Driven Apps & Custom Pages (Intermediate → Advanced)
-* **Module 06 — Model-Driven Apps (MDA)** *(Planned)*
-  * Forms (Main, Quick Create, Quick View), Views, Charts, Dashboards
-  * Business Process Flows (BPF), Site Maps, Modern App Designer
-  * Command Bar customization with **Power Fx**
+* **[Module 06 — Model-Driven Apps (MDA)](./phase-03-model-driven-and-custom-pages/module-06-model-driven-apps/README.md)** ✅ *Available Now (Multi-Part Guide)*
+  * [01 — Modern App Designer & Site Map Navigation](./phase-03-model-driven-and-custom-pages/module-06-model-driven-apps/01-app-designer-and-sitemap.md)
+  * [02 — Forms, Views, Subgrids, Charts & Dashboards](./phase-03-model-driven-and-custom-pages/module-06-model-driven-apps/02-forms-views-and-dashboards.md)
+  * [03 — Business Process Flows (BPF) & Power Fx Command Bar](./phase-03-model-driven-and-custom-pages/module-06-model-driven-apps/03-bpf-and-powerfx-command-bar.md)
+  * [04 — Hands-On Lab (25 Minutes)](./phase-03-model-driven-and-custom-pages/module-06-model-driven-apps/04-hands-on-lab.md)
+  * [05 — Top 10 Interview Questions (MAANG & Top MNCs)](./phase-03-model-driven-and-custom-pages/module-06-model-driven-apps/05-interview-questions.md)
 * **Module 07 — Converged Apps: Custom Pages** *(Planned)*
   * Embedding Canvas-style Custom Pages inside Model-Driven Apps
   * Passing context (`Param`, `RecordItem`), Side Panes, Dialogs
