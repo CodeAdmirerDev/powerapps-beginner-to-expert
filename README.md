@@ -92,11 +92,12 @@ A structured, hands-on learning path and reference guide to go from **zero Power
   * [03 — GitHub Actions CI/CD & Automated Testing](./phase-05-ai-security-and-alm/module-13-solutions-alm-and-cicd/03-github-actions-cicd-and-testing.md)
   * [04 — Hands-On Lab (25 Minutes)](./phase-05-ai-security-and-alm/module-13-solutions-alm-and-cicd/04-hands-on-lab.md)
   * [05 — Top 10 Interview Questions (MAANG & Top MNCs)](./phase-05-ai-security-and-alm/module-13-solutions-alm-and-cicd/05-interview-questions.md)
-* **Module 14 — Capstone Projects & Interview Prep** *(Planned)*
-  * **Project 1 (Canvas + SharePoint/Dataverse):** Responsive Leave & Expense Tracker
-  * **Project 2 (Model-Driven + Custom Page + Power Automate):** Enterprise Ticketing / Asset Management System
-  * **Project 3 (Pro-Dev):** Custom PCF React Control + Azure API Custom Connector + GitHub Actions ALM Pipeline
-  * Architecture & Senior Power Platform Developer Interview Q&A
+* **[Module 14 — Capstone Projects & Interview Prep](./phase-05-ai-security-and-alm/module-14-capstone-and-interview-prep/README.md)** ✅ *Available Now (Multi-Part Guide)*
+  * [01 — Capstone Project 1: Responsive Leave & Expense Tracker (Canvas + Dataverse + Flow)](./phase-05-ai-security-and-alm/module-14-capstone-and-interview-prep/01-capstone-1-responsive-leave-and-expense.md)
+  * [02 — Capstone Project 2: Enterprise IT Ticketing & Asset System (MDA + Custom Page + AI Builder)](./phase-05-ai-security-and-alm/module-14-capstone-and-interview-prep/02-capstone-2-enterprise-ticketing-mda.md)
+  * [03 — Capstone Project 3: Pro-Dev End-to-End Platform (PCF React + C# Plugin + API + GitHub CI/CD)](./phase-05-ai-security-and-alm/module-14-capstone-and-interview-prep/03-capstone-3-prodev-pcf-api-alm.md)
+  * [04 — Microsoft Certification Roadmap (`PL-900` → `PL-600`) & Resume Strategy](./phase-05-ai-security-and-alm/module-14-capstone-and-interview-prep/04-certification-roadmap-and-resume-tips.md)
+  * [05 — Top 10 Senior / Architect System Design Interview Questions (MAANG & Top MNCs)](./phase-05-ai-security-and-alm/module-14-capstone-and-interview-prep/05-interview-questions.md)
 
 ---
 
