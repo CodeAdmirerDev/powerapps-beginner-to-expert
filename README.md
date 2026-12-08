@@ -101,7 +101,17 @@ A structured, hands-on learning path and reference guide to go from **zero Power
 
 ---
 
+## Practice Labs: Real-World Scenarios (All Developer Tracks)
+Sharpen your skills with **18 hands-on problem scenarios** (including step-by-step **Tips to Solve** and **Definition of Done** checklists) for Canvas/Power Fx, Dataverse/MDA, Power Automate, AI Builder, Pro-Dev (PCF/C#), and ALM Architects:
+
+* **[Practice Labs Hub](./labs/README.md)**
+  * **[01 — Easy Scenarios](./labs/01-easy-scenarios.md)** (6 beginner/citizen-dev problems: Responsive Directory, Safe `IfError` Form, `Date Only` & Alternate Keys, Vendor MDA + BPF, Scheduled Digest Flow, Custom Connector)
+  * **[02 — Medium Scenarios](./labs/02-medium-scenarios.md)** (6 intermediate/senior problems: Zero-Delegation 50k Search + UDF, Single-Batch Bulk `Patch`, Converged Custom Page Dialog, Infinite-Loop-Safe `Scope` Flow + FetchXML, AI Builder JSON Triage, Row + Column-Level Security)
+  * **[03 — Difficult Scenarios](./labs/03-difficult-scenarios.md)** (6 expert/pro-dev/architect problems: Virtual React PCF Control, Stage 20 C# Plug-in + `PreImage`, 200k SAP Sync + Elastic/Virtual Tables, Offline Mobile Profile, Entra ID OAuth 2.0 + APIM, Full GitHub Actions CI/CD + Playwright Test Engine)
+
+---
+
 ## How to Use This Repository
 1. Read each module in order, starting with **[Module 01](./phase-01-foundations/module-01-architecture-and-licensing.md)**.
-2. Complete the **Hands-On Lab** at the end of each module in your Power Apps Trial / Sandbox environment (`https://make.powerapps.com`).
-3. Test your understanding with the **Self-Check Quiz** at the end of each module before moving on.
+2. Complete the **Hands-On Lab** inside each module in your Power Apps Trial / Sandbox environment (`https://make.powerapps.com`).
+3. Challenge yourself with the **[Practice Labs (`Easy → Medium → Difficult`)](./labs/README.md)** and **Top 10 Interview Questions** in every module.
