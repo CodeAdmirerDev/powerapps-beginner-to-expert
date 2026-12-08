@@ -22,10 +22,12 @@ A structured, hands-on learning path and reference guide to go from **zero Power
   * [05 — Top 10 Interview Questions (MAANG & Top MNCs)](./phase-01-foundations/module-02-dataverse-deep-dive/05-interview-questions.md)
 
 ### Phase 2: Canvas Apps & Power Fx Mastery (Intermediate)
-* **Module 03 — Modern Canvas App UI & Responsive Design** *(Planned)*
-  * Modern Controls (Fluent UI v9), Themes, Containers (Horizontal/Vertical auto-layout)
-  * Screen templates, Components, Component Libraries, `App.OnStart` vs. `App.Formulas` (Named Formulas)
-  * Responsive breakpoints (Desktop, Tablet, Mobile)
+* **[Module 03 — Modern Canvas App UI & Responsive Design](./phase-02-canvas-apps-and-powerfx/module-03-modern-canvas-ui/README.md)** ✅ *Available Now (Multi-Part Guide)*
+  * [01 — Modern Controls (Fluent UI v9), Themes & Accessibility](./phase-02-canvas-apps-and-powerfx/module-03-modern-canvas-ui/01-modern-controls-and-theming.md)
+  * [02 — Responsive Containers & Breakpoints](./phase-02-canvas-apps-and-powerfx/module-03-modern-canvas-ui/02-responsive-containers-and-breakpoints.md)
+  * [03 — App Lifecycle: `App.Formulas` vs. `App.OnStart` vs. `App.StartScreen`](./phase-02-canvas-apps-and-powerfx/module-03-modern-canvas-ui/03-app-lifecycle-and-named-formulas.md)
+  * [04 — Components, Component Libraries & Hands-On Lab](./phase-02-canvas-apps-and-powerfx/module-03-modern-canvas-ui/04-components-libraries-and-lab.md)
+  * [05 — Top 10 Interview Questions (MAANG & Top MNCs)](./phase-02-canvas-apps-and-powerfx/module-03-modern-canvas-ui/05-interview-questions.md)
 * **Module 04 — Power Fx Language & State Management** *(Planned)*
   * Variables (`Set`, `UpdateContext`), Collections (`Collect`, `ClearCollect`), `With()`, `ForAll()`
   * **Delegation** (the #1 real-world bottleneck: delegable vs. non-delegable queries, workarounds)
