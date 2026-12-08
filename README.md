@@ -86,10 +86,12 @@ A structured, hands-on learning path and reference guide to go from **zero Power
   * [03 — Performance Profiling: Power Apps Monitor & Application Insights](./phase-05-ai-security-and-alm/module-12-security-governance-and-performance/03-monitor-and-performance-tuning.md)
   * [04 — Hands-On Lab (25 Minutes)](./phase-05-ai-security-and-alm/module-12-security-governance-and-performance/04-hands-on-lab.md)
   * [05 — Top 10 Interview Questions (MAANG & Top MNCs)](./phase-05-ai-security-and-alm/module-12-security-governance-and-performance/05-interview-questions.md)
-* **Module 13 — Solutions, ALM & CI/CD** *(Planned)*
-  * Solutions (Managed vs. Unmanaged), Publishers, Environment Variables, Connection References
-  * **GitHub Actions** & **Azure DevOps** pipelines using Power Platform Build Tools / `pac cli`
-  * Automated testing (Power Apps Test Engine / Playwright)
+* **[Module 13 — Solutions, ALM & CI/CD](./phase-05-ai-security-and-alm/module-13-solutions-alm-and-cicd/README.md)** ✅ *Available Now (Multi-Part Guide)*
+  * [01 — Solutions, Publishers & Solution Layering](./phase-05-ai-security-and-alm/module-13-solutions-alm-and-cicd/01-solutions-publishers-and-layering.md)
+  * [02 — Environment Variables, Connection References & Power Platform Pipelines](./phase-05-ai-security-and-alm/module-13-solutions-alm-and-cicd/02-env-vars-connection-refs-and-pipelines.md)
+  * [03 — GitHub Actions CI/CD & Automated Testing](./phase-05-ai-security-and-alm/module-13-solutions-alm-and-cicd/03-github-actions-cicd-and-testing.md)
+  * [04 — Hands-On Lab (25 Minutes)](./phase-05-ai-security-and-alm/module-13-solutions-alm-and-cicd/04-hands-on-lab.md)
+  * [05 — Top 10 Interview Questions (MAANG & Top MNCs)](./phase-05-ai-security-and-alm/module-13-solutions-alm-and-cicd/05-interview-questions.md)
 * **Module 14 — Capstone Projects & Interview Prep** *(Planned)*
   * **Project 1 (Canvas + SharePoint/Dataverse):** Responsive Leave & Expense Tracker
   * **Project 2 (Model-Driven + Custom Page + Power Automate):** Enterprise Ticketing / Asset Management System
