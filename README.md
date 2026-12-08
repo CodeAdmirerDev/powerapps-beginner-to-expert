@@ -28,10 +28,12 @@ A structured, hands-on learning path and reference guide to go from **zero Power
   * [03 — App Lifecycle: `App.Formulas` vs. `App.OnStart` vs. `App.StartScreen`](./phase-02-canvas-apps-and-powerfx/module-03-modern-canvas-ui/03-app-lifecycle-and-named-formulas.md)
   * [04 — Components, Component Libraries & Hands-On Lab](./phase-02-canvas-apps-and-powerfx/module-03-modern-canvas-ui/04-components-libraries-and-lab.md)
   * [05 — Top 10 Interview Questions (MAANG & Top MNCs)](./phase-02-canvas-apps-and-powerfx/module-03-modern-canvas-ui/05-interview-questions.md)
-* **Module 04 — Power Fx Language & State Management** *(Planned)*
-  * Variables (`Set`, `UpdateContext`), Collections (`Collect`, `ClearCollect`), `With()`, `ForAll()`
-  * **Delegation** (the #1 real-world bottleneck: delegable vs. non-delegable queries, workarounds)
-  * Error handling (`IfError`, `IsError`, `Notify`), User-Defined Functions (UDFs)
+* **[Module 04 — Power Fx Language & State Management](./phase-02-canvas-apps-and-powerfx/module-04-powerfx-and-state/README.md)** ✅ *Available Now (Multi-Part Guide)*
+  * [01 — Variables, Collections & Table Shaping](./phase-02-canvas-apps-and-powerfx/module-04-powerfx-and-state/01-variables-and-collections.md)
+  * [02 — Delegation Deep Dive (The #1 Bottleneck)](./phase-02-canvas-apps-and-powerfx/module-04-powerfx-and-state/02-delegation-deep-dive.md)
+  * [03 — Modern Power Fx: `With()`, `ForAll()`, UDFs, `ParseJSON` & Error Handling](./phase-02-canvas-apps-and-powerfx/module-04-powerfx-and-state/03-functional-powerfx-udfs-and-errors.md)
+  * [04 — Hands-On Lab (25 Minutes)](./phase-02-canvas-apps-and-powerfx/module-04-powerfx-and-state/04-hands-on-lab.md)
+  * [05 — Top 10 Interview Questions (MAANG & Top MNCs)](./phase-02-canvas-apps-and-powerfx/module-04-powerfx-and-state/05-interview-questions.md)
 * **Module 05 — Data Operations & Offline Capabilities** *(Planned)*
   * `LookUp`, `Filter`, `Search`, `Patch` (create, update, bulk patch), `SubmitForm` vs. `Patch`
   * Working with attachments, images, SharePoint, SQL, and Dataverse in Canvas Apps
