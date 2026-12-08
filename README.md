@@ -61,9 +61,11 @@ A structured, hands-on learning path and reference guide to go from **zero Power
   * [03 — Child Flows, Error Handling (`Scope`) & Performance](./phase-04-automation-and-pro-dev/module-08-power-automate-integration/03-child-flows-error-handling-and-performance.md)
   * [04 — Hands-On Lab (25 Minutes)](./phase-04-automation-and-pro-dev/module-08-power-automate-integration/04-hands-on-lab.md)
   * [05 — Top 10 Interview Questions (MAANG & Top MNCs)](./phase-04-automation-and-pro-dev/module-08-power-automate-integration/05-interview-questions.md)
-* **Module 09 — Custom Connectors & APIs** *(Planned)*
-  * Connecting REST APIs, OpenAPI/Swagger definitions, OAuth 2.0 / Microsoft Entra ID authentication
-  * Calling Azure Functions / ASP.NET Core Web APIs securely from Power Apps
+* **[Module 09 — Custom Connectors & APIs](./phase-04-automation-and-pro-dev/module-09-custom-connectors-and-apis/README.md)** ✅ *Available Now (Multi-Part Guide)*
+  * [01 — OpenAPI & Custom Connector Anatomy](./phase-04-automation-and-pro-dev/module-09-custom-connectors-and-apis/01-openapi-and-connector-anatomy.md)
+  * [02 — Authentication (OAuth 2.0 / Entra ID) & Enterprise APIs](./phase-04-automation-and-pro-dev/module-09-custom-connectors-and-apis/02-authentication-and-azure-apis.md)
+  * [03 — Hands-On Lab (20 Minutes)](./phase-04-automation-and-pro-dev/module-09-custom-connectors-and-apis/03-hands-on-lab.md)
+  * [04 — Top 10 Interview Questions (MAANG & Top MNCs)](./phase-04-automation-and-pro-dev/module-09-custom-connectors-and-apis/04-interview-questions.md)
 * **Module 10 — Pro-Dev Power Platform (10-Yr Dev Superpowers)** *(Planned)*
   * **PCF (Power Apps Component Framework):** Building custom UI controls using **TypeScript + React** (`pac pcf init`)
   * **Dataverse Plug-ins:** Server-side C# `.NET` plug-ins (Pre-validation, Pre-operation, Post-operation) & **Low-code Plug-ins**
