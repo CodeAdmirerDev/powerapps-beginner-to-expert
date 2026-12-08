@@ -66,10 +66,12 @@ A structured, hands-on learning path and reference guide to go from **zero Power
   * [02 — Authentication (OAuth 2.0 / Entra ID) & Enterprise APIs](./phase-04-automation-and-pro-dev/module-09-custom-connectors-and-apis/02-authentication-and-azure-apis.md)
   * [03 — Hands-On Lab (20 Minutes)](./phase-04-automation-and-pro-dev/module-09-custom-connectors-and-apis/03-hands-on-lab.md)
   * [04 — Top 10 Interview Questions (MAANG & Top MNCs)](./phase-04-automation-and-pro-dev/module-09-custom-connectors-and-apis/04-interview-questions.md)
-* **Module 10 — Pro-Dev Power Platform (10-Yr Dev Superpowers)** *(Planned)*
-  * **PCF (Power Apps Component Framework):** Building custom UI controls using **TypeScript + React** (`pac pcf init`)
-  * **Dataverse Plug-ins:** Server-side C# `.NET` plug-ins (Pre-validation, Pre-operation, Post-operation) & **Low-code Plug-ins**
-  * **Dataverse Web API & PAC CLI (`pac`):** Scripting, FetchXML, XrmToolBox essentials, Client-side JavaScript (`formContext`)
+* **[Module 10 — Pro-Dev Power Platform (PCF, C# Plug-ins, Web API & PAC CLI)](./phase-04-automation-and-pro-dev/module-10-pro-dev-power-platform/README.md)** ✅ *Available Now (Multi-Part Guide)*
+  * [01 — PCF (Power Apps Component Framework) with TypeScript & React](./phase-04-automation-and-pro-dev/module-10-pro-dev-power-platform/01-pcf-typescript-and-react.md)
+  * [02 — Dataverse Server-Side Plug-ins (C# .NET) & Low-Code Plug-ins](./phase-04-automation-and-pro-dev/module-10-pro-dev-power-platform/02-dataverse-plugins-and-lowcode.md)
+  * [03 — Dataverse Web API, Client Scripting (`formContext`) & `pac` CLI](./phase-04-automation-and-pro-dev/module-10-pro-dev-power-platform/03-web-api-client-js-and-pac-cli.md)
+  * [04 — Hands-On Lab (30 Minutes)](./phase-04-automation-and-pro-dev/module-10-pro-dev-power-platform/04-hands-on-lab.md)
+  * [05 — Top 10 Interview Questions (MAANG & Top MNCs)](./phase-04-automation-and-pro-dev/module-10-pro-dev-power-platform/05-interview-questions.md)
 
 ### Phase 5: Modern AI, Security & Enterprise ALM (Expert)
 * **Module 11 — Copilot, AI Builder & Generative Capabilities** *(Planned)*
