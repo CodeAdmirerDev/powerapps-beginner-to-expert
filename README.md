@@ -34,10 +34,12 @@ A structured, hands-on learning path and reference guide to go from **zero Power
   * [03 — Modern Power Fx: `With()`, `ForAll()`, UDFs, `ParseJSON` & Error Handling](./phase-02-canvas-apps-and-powerfx/module-04-powerfx-and-state/03-functional-powerfx-udfs-and-errors.md)
   * [04 — Hands-On Lab (25 Minutes)](./phase-02-canvas-apps-and-powerfx/module-04-powerfx-and-state/04-hands-on-lab.md)
   * [05 — Top 10 Interview Questions (MAANG & Top MNCs)](./phase-02-canvas-apps-and-powerfx/module-04-powerfx-and-state/05-interview-questions.md)
-* **Module 05 — Data Operations & Offline Capabilities** *(Planned)*
-  * `LookUp`, `Filter`, `Search`, `Patch` (create, update, bulk patch), `SubmitForm` vs. `Patch`
-  * Working with attachments, images, SharePoint, SQL, and Dataverse in Canvas Apps
-  * Mobile offline mode & Dataverse offline profiles
+* **[Module 05 — Data Operations & Offline Capabilities](./phase-02-canvas-apps-and-powerfx/module-05-data-operations-and-offline/README.md)** ✅ *Available Now (Multi-Part Guide)*
+  * [01 — Reading & Querying Data (`LookUp`, `Filter`, Polymorphic Lookups & ECS)](./phase-02-canvas-apps-and-powerfx/module-05-data-operations-and-offline/01-reading-and-querying-data.md)
+  * [02 — Writing Data (`Patch` vs. `SubmitForm`, `Relate`, `Remove`)](./phase-02-canvas-apps-and-powerfx/module-05-data-operations-and-offline/02-writing-data-patch-vs-forms.md)
+  * [03 — Files, Images & Offline Capabilities](./phase-02-canvas-apps-and-powerfx/module-05-data-operations-and-offline/03-files-images-and-offline.md)
+  * [04 — Hands-On Lab (25 Minutes)](./phase-02-canvas-apps-and-powerfx/module-05-data-operations-and-offline/04-hands-on-lab.md)
+  * [05 — Top 10 Interview Questions (MAANG & Top MNCs)](./phase-02-canvas-apps-and-powerfx/module-05-data-operations-and-offline/05-interview-questions.md)
 
 ### Phase 3: Model-Driven Apps & Custom Pages (Intermediate → Advanced)
 * **Module 06 — Model-Driven Apps (MDA)** *(Planned)*
