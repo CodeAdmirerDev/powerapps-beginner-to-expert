@@ -55,9 +55,12 @@ A structured, hands-on learning path and reference guide to go from **zero Power
   * [04 — Top 10 Interview Questions (MAANG & Top MNCs)](./phase-03-model-driven-and-custom-pages/module-07-custom-pages/04-interview-questions.md)
 
 ### Phase 4: Automation, Integration & Pro-Dev Extensibility (Advanced)
-* **Module 08 — Power Automate Integration** *(Planned)*
-  * Instant cloud flows triggered from Power Apps (v2 trigger & `Respond to a PowerApp or flow`)
-  * Dataverse triggers & actions, OData filters, FetchXML queries, Child flows, Error handling (`Scope` try-catch)
+* **[Module 08 — Power Automate Integration](./phase-04-automation-and-pro-dev/module-08-power-automate-integration/README.md)** ✅ *Available Now (Multi-Part Guide)*
+  * [01 — Calling Flows from Power Apps (`Power Apps (V2)` & Returning JSON)](./phase-04-automation-and-pro-dev/module-08-power-automate-integration/01-powerapps-v2-triggers-and-responses.md)
+  * [02 — Dataverse Triggers, OData Filters & FetchXML](./phase-04-automation-and-pro-dev/module-08-power-automate-integration/02-dataverse-triggers-odata-and-fetchxml.md)
+  * [03 — Child Flows, Error Handling (`Scope`) & Performance](./phase-04-automation-and-pro-dev/module-08-power-automate-integration/03-child-flows-error-handling-and-performance.md)
+  * [04 — Hands-On Lab (25 Minutes)](./phase-04-automation-and-pro-dev/module-08-power-automate-integration/04-hands-on-lab.md)
+  * [05 — Top 10 Interview Questions (MAANG & Top MNCs)](./phase-04-automation-and-pro-dev/module-08-power-automate-integration/05-interview-questions.md)
 * **Module 09 — Custom Connectors & APIs** *(Planned)*
   * Connecting REST APIs, OpenAPI/Swagger definitions, OAuth 2.0 / Microsoft Entra ID authentication
   * Calling Azure Functions / ASP.NET Core Web APIs securely from Power Apps
