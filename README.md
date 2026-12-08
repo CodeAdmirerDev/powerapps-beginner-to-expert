@@ -74,10 +74,12 @@ A structured, hands-on learning path and reference guide to go from **zero Power
   * [05 — Top 10 Interview Questions (MAANG & Top MNCs)](./phase-04-automation-and-pro-dev/module-10-pro-dev-power-platform/05-interview-questions.md)
 
 ### Phase 5: Modern AI, Security & Enterprise ALM (Expert)
-* **Module 11 — Copilot, AI Builder & Generative Capabilities** *(Planned)*
-  * Copilot in Power Apps (app generation, Copilot Studio agents embedded in apps)
-  * AI Builder (document processing, prompt engineering with GPT models, classification)
-  * Generative Pages & modern AI-assisted development patterns
+* **[Module 11 — Copilot, AI Builder & Generative Capabilities](./phase-05-ai-security-and-alm/module-11-copilot-and-ai-builder/README.md)** ✅ *Available Now (Multi-Part Guide)*
+  * [01 — Copilot in Power Apps, Plan Designer & Generative UX](./phase-05-ai-security-and-alm/module-11-copilot-and-ai-builder/01-copilot-in-power-apps-and-generative-pages.md)
+  * [02 — AI Builder: Custom Prompts (GPT) & Document Processing](./phase-05-ai-security-and-alm/module-11-copilot-and-ai-builder/02-ai-builder-and-custom-prompts.md)
+  * [03 — Copilot Studio Agents, Governance & Responsible AI](./phase-05-ai-security-and-alm/module-11-copilot-and-ai-builder/03-copilot-studio-integration.md)
+  * [04 — Hands-On Lab (25 Minutes)](./phase-05-ai-security-and-alm/module-11-copilot-and-ai-builder/04-hands-on-lab.md)
+  * [05 — Top 10 Interview Questions (MAANG & Top MNCs)](./phase-05-ai-security-and-alm/module-11-copilot-and-ai-builder/05-interview-questions.md)
 * **Module 12 — Security, Governance & Performance** *(Planned)*
   * Dataverse Security Model: Business Units, Security Roles (User/BU/Parent-Child/Org), Field-level security, Teams
   * DLP (Data Loss Prevention) policies, Monitor tool & Performance profiling
